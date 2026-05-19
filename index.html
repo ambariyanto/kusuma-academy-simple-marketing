@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Marketing: E-book Strategi Marketing Seharga Ngopi</title>
+  <meta name="description" content="Kuasai strategi marketing taktis dalam waktu kurang dari 1 jam. E-book praktis untuk UMKM, pebisnis muda, dan marketer Indonesia.">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1e293b',
+            'primary-foreground': '#f8fafc',
+            accent: '#14b8a6',
+            'accent-foreground': '#042f2e',
+            background: '#ffffff',
+            foreground: '#0f172a',
+            muted: '#f1f5f9',
+            'muted-foreground': '#64748b',
+            card: '#ffffff',
+            border: '#e2e8f0',
+            secondary: '#f8fafc',
+            destructive: '#ef4444',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Google Material Icons -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+  
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .material-icons-outlined { vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-background text-foreground antialiased">
+
+  <!-- Hero Section -->
+  <section class="relative min-h-screen bg-primary text-primary-foreground overflow-hidden">
+    <!-- Background Pattern -->
+    <div class="absolute inset-0 opacity-10">
+      <div class="absolute top-20 right-20 w-72 h-72 rounded-full bg-accent blur-3xl"></div>
+      <div class="absolute bottom-20 left-20 w-96 h-96 rounded-full bg-accent/50 blur-3xl"></div>
+    </div>
+    
+    <div class="relative container mx-auto px-4 py-16 lg:py-24">
+      <div class="max-w-[800px] mx-auto flex flex-col items-center text-center gap-10">
+        <!-- Badge -->
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/20 text-accent border border-accent/30">
+          <span class="material-icons-outlined text-base">local_cafe</span>
+          <span class="text-sm font-medium">Seharga Sekali Ngopi</span>
+        </div>
+        
+        <!-- Content First -->
+        <div class="flex flex-col items-center gap-6">
+          <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight text-balance">
+            Simple Marketing: Belajar Marketing Seharga Ngopi!
+          </h1>
+          
+          <p class="text-lg md:text-xl text-primary-foreground/80 leading-relaxed max-w-xl">
+            Inti strategi marketing tanpa basa-basi teori akademis yang bisa Anda kuasai dalam waktu kurang dari 1 jam untuk menyelamatkan bisnis Anda dari boncos jutaan rupiah.
+          </p>
+          
+          <div class="flex flex-col items-center gap-4">
+            <a href="#cta" class="inline-flex items-center gap-2 bg-accent hover:bg-accent/90 text-accent-foreground font-semibold text-lg px-8 py-4 rounded-lg transition-colors">
+              Download E-book Sekarang
+              <span class="material-icons-outlined">arrow_forward</span>
+            </a>
+            <span class="text-sm text-primary-foreground/60">Akses Instan Setelah Pembayaran</span>
+          </div>
+          
+          <div class="flex flex-wrap justify-center gap-6 pt-4 text-sm text-primary-foreground/60">
+            <div class="flex items-center gap-2">
+              <div class="w-2 h-2 rounded-full bg-accent"></div>
+              <span>15 Halaman Padat</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <div class="w-2 h-2 rounded-full bg-accent"></div>
+              <span>&lt; 1 Jam Baca</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <div class="w-2 h-2 rounded-full bg-accent"></div>
+              <span>Zero Fluff</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Book Cover at Bottom -->
+        <div class="relative mt-4">
+          <!-- Book Shadow -->
+          <div class="absolute -bottom-8 left-1/2 -translate-x-1/2 w-[80%] h-8 bg-black/30 blur-2xl rounded-full"></div>
+          
+          <!-- Book -->
+          <div class="relative transform hover:scale-105 transition-transform duration-500">
+            <img
+              src="./images/ebook-cover.jpeg"
+              alt="Simple Marketing E-book Cover by Dr. Kurniawan Muhammad"
+              width="320"
+              height="450"
+              class="rounded-lg shadow-2xl"
+            >
+            
+            <!-- Price Tag -->
+            <div class="absolute -top-4 -right-4 bg-accent text-accent-foreground px-4 py-2 rounded-full font-bold shadow-lg">
+              Rp49.900
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pain Points Section -->
+  <section class="py-20 lg:py-28 bg-background">
+    <div class="container mx-auto px-4">
+      <div class="max-w-[800px] mx-auto flex flex-col gap-12">
+        <div class="text-center flex flex-col gap-4">
+          <span class="inline-block px-4 py-1.5 rounded-full bg-destructive/10 text-destructive text-sm font-medium self-center">
+            Fakta Pahit
+          </span>
+          <h2 class="text-3xl md:text-4xl font-bold text-foreground text-balance">
+            Kenapa Produkmu Belum Tentu Laku di Pasar?
+          </h2>
+          <p class="text-lg text-muted-foreground">
+            Banyak pebisnis terjebak dalam kesalahan yang sama berulang-ulang
+          </p>
+        </div>
+        
+        <div class="flex flex-col gap-4">
+          <!-- Pain Point 1 -->
+          <div class="group relative p-6 rounded-2xl border border-border bg-card hover:border-accent/50 hover:shadow-lg transition-all duration-300">
+            <div class="flex items-start gap-4">
+              <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-destructive/10 flex items-center justify-center group-hover:bg-accent/10 transition-colors">
+                <span class="material-icons-outlined text-destructive group-hover:text-accent transition-colors">trending_down</span>
+              </div>
+              <div class="flex-1">
+                <h3 class="font-semibold text-lg text-foreground mb-2">FOMO Ikut Tren</h3>
+                <p class="text-muted-foreground text-sm leading-relaxed">Asal meniru apa yang viral tanpa melihat realitas nyata kebutuhan pasar.</p>
+              </div>
+              <span class="text-5xl font-bold text-muted/20 select-none">1</span>
+            </div>
+          </div>
+          
+          <!-- Pain Point 2 -->
+          <div class="group relative p-6 rounded-2xl border border-border bg-card hover:border-accent/50 hover:shadow-lg transition-all duration-300">
+            <div class="flex items-start gap-4">
+              <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-destructive/10 flex items-center justify-center group-hover:bg-accent/10 transition-colors">
+                <span class="material-icons-outlined text-destructive group-hover:text-accent transition-colors">warning</span>
+              </div>
+              <div class="flex-1">
+                <h3 class="font-semibold text-lg text-foreground mb-2">Jatuh Cinta pada Fitur</h3>
+                <p class="text-muted-foreground text-sm leading-relaxed">Sibuk membanggakan kehebatan teknis produk padahal pasar hanya mencari solusi.</p>
+              </div>
+              <span class="text-5xl font-bold text-muted/20 select-none">2</span>
+            </div>
+          </div>
+          
+          <!-- Pain Point 3 -->
+          <div class="group relative p-6 rounded-2xl border border-border bg-card hover:border-accent/50 hover:shadow-lg transition-all duration-300">
+            <div class="flex items-start gap-4">
+              <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-destructive/10 flex items-center justify-center group-hover:bg-accent/10 transition-colors">
+                <span class="material-icons-outlined text-destructive group-hover:text-accent transition-colors">swords</span>
+              </div>
+              <div class="flex-1">
+                <h3 class="font-semibold text-lg text-foreground mb-2">Perang Harga</h3>
+                <p class="text-muted-foreground text-sm leading-relaxed">Menawarkan produk yang sama persis dengan kompetitor hingga mengikis habis margin keuntungan.</p>
+              </div>
+              <span class="text-5xl font-bold text-muted/20 select-none">3</span>
+            </div>
+          </div>
+          
+          <!-- Pain Point 4 -->
+          <div class="group relative p-6 rounded-2xl border border-border bg-card hover:border-accent/50 hover:shadow-lg transition-all duration-300">
+            <div class="flex items-start gap-4">
+              <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-destructive/10 flex items-center justify-center group-hover:bg-accent/10 transition-colors">
+                <span class="material-icons-outlined text-destructive group-hover:text-accent transition-colors">gps_off</span>
+              </div>
+              <div class="flex-1">
+                <h3 class="font-semibold text-lg text-foreground mb-2">Menembak dalam Gelap</h3>
+                <p class="text-muted-foreground text-sm leading-relaxed">Merilis produk ke pasar secara asal-asalan tanpa dasar riset yang taktis.</p>
+              </div>
+              <span class="text-5xl font-bold text-muted/20 select-none">4</span>
+            </div>
+          </div>
+          
+          <!-- Pain Point 5 -->
+          <div class="group relative p-6 rounded-2xl border border-border bg-card hover:border-accent/50 hover:shadow-lg transition-all duration-300">
+            <div class="flex items-start gap-4">
+              <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-destructive/10 flex items-center justify-center group-hover:bg-accent/10 transition-colors">
+                <span class="material-icons-outlined text-destructive group-hover:text-accent transition-colors">campaign</span>
+              </div>
+              <div class="flex-1">
+                <h3 class="font-semibold text-lg text-foreground mb-2">Hard Selling</h3>
+                <p class="text-muted-foreground text-sm leading-relaxed">Terus-menerus memaksa jualan secara agresif alih-alih membangun kedekatan.</p>
+              </div>
+              <span class="text-5xl font-bold text-muted/20 select-none">5</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Inside Book Section -->
+  <section class="py-20 lg:py-28 bg-primary text-primary-foreground">
+    <div class="container mx-auto px-4">
+      <div class="max-w-[800px] mx-auto flex flex-col gap-12">
+        <div class="text-center flex flex-col gap-4">
+          <span class="inline-block px-4 py-1.5 rounded-full bg-accent/20 text-accent text-sm font-medium self-center">
+            Isi E-book
+          </span>
+          <h2 class="text-3xl md:text-4xl font-bold text-balance">
+            5 Pilar Strategi Marketing Taktis
+          </h2>
+          <p class="text-lg text-primary-foreground/70">
+            E-buku ini merangkum seluruh strategi marketing taktis Dr. Kurniawan Muhammad ke dalam 5 pilar murni tanpa basa-basi
+          </p>
+        </div>
+        
+        <div class="flex flex-col gap-4">
+          <!-- Pillar 1 -->
+          <div class="group relative p-6 rounded-2xl bg-primary-foreground/5 border border-primary-foreground/10 hover:bg-primary-foreground/10 hover:border-accent/50 transition-all duration-300">
+            <div class="absolute -top-3 -left-3 w-10 h-10 rounded-full bg-accent text-accent-foreground flex items-center justify-center font-bold text-sm">01</div>
+            <div class="flex items-start gap-4 pt-2">
+              <div class="flex-shrink-0 w-14 h-14 rounded-xl bg-accent/20 flex items-center justify-center group-hover:bg-accent/30 transition-colors">
+                <span class="material-icons-outlined text-accent text-2xl">menu_book</span>
+              </div>
+              <div class="flex-1">
+                <h3 class="font-semibold text-xl mb-2 text-primary-foreground">Marketing Sederhana ala Jurnalis</h3>
+                <p class="text-primary-foreground/70 leading-relaxed">Mengubah cara jualan agresif (hard selling) menjadi seni mengabarkan nilai lewat cerita (storytelling) yang relevan bagi kebutuhan konsumen.</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Pillar 2 -->
+          <div class="group relative p-6 rounded-2xl bg-primary-foreground/5 border border-primary-foreground/10 hover:bg-primary-foreground/10 hover:border-accent/50 transition-all duration-300">
+            <div class="absolute -top-3 -left-3 w-10 h-10 rounded-full bg-accent text-accent-foreground flex items-center justify-center font-bold text-sm">02</div>
+            <div class="flex items-start gap-4 pt-2">
+              <div class="flex-shrink-0 w-14 h-14 rounded-xl bg-accent/20 flex items-center justify-center group-hover:bg-accent/30 transition-colors">
+                <span class="material-icons-outlined text-accent text-2xl">visibility</span>
+              </div>
+              <div class="flex-1">
+                <h3 class="font-semibold text-xl mb-2 text-primary-foreground">Solusi Nyata dari Pengamatan Aktual</h3>
+                <p class="text-primary-foreground/70 leading-relaxed">Panduan turun ke lapangan demi merumuskan produk yang menjawab masalah riil pasar, bukan sekadar mengikuti tren atau membanggakan fitur teknis.</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Pillar 3 -->
+          <div class="group relative p-6 rounded-2xl bg-primary-foreground/5 border border-primary-foreground/10 hover:bg-primary-foreground/10 hover:border-accent/50 transition-all duration-300">
+            <div class="absolute -top-3 -left-3 w-10 h-10 rounded-full bg-accent text-accent-foreground flex items-center justify-center font-bold text-sm">03</div>
+            <div class="flex items-start gap-4 pt-2">
+              <div class="flex-shrink-0 w-14 h-14 rounded-xl bg-accent/20 flex items-center justify-center group-hover:bg-accent/30 transition-colors">
+                <span class="material-icons-outlined text-accent text-2xl">fingerprint</span>
+              </div>
+              <div class="flex-1">
+                <h3 class="font-semibold text-xl mb-2 text-primary-foreground">Strategi Menjadi "Satu-satunya"</h3>
+                <p class="text-primary-foreground/70 leading-relaxed">Formula membangun diferensiasi radikal dan personal branding yang kuat agar bisnis Anda lepas dari jebakan perang harga yang mematikan.</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Pillar 4 -->
+          <div class="group relative p-6 rounded-2xl bg-primary-foreground/5 border border-primary-foreground/10 hover:bg-primary-foreground/10 hover:border-accent/50 transition-all duration-300">
+            <div class="absolute -top-3 -left-3 w-10 h-10 rounded-full bg-accent text-accent-foreground flex items-center justify-center font-bold text-sm">04</div>
+            <div class="flex items-start gap-4 pt-2">
+              <div class="flex-shrink-0 w-14 h-14 rounded-xl bg-accent/20 flex items-center justify-center group-hover:bg-accent/30 transition-colors">
+                <span class="material-icons-outlined text-accent text-2xl">psychology</span>
+              </div>
+              <div class="flex-1">
+                <h3 class="font-semibold text-xl mb-2 text-primary-foreground">Komunikasi Kreatif & Psikologi Konsumen</h3>
+                <p class="text-primary-foreground/70 leading-relaxed">Taktik menyentuh 5 emosi dasar manusia, memanfaatkan kekuatan nostalgia (retro marketing), serta membangun persepsi nilai produk yang tinggi di benak publik.</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Pillar 5 -->
+          <div class="group relative p-6 rounded-2xl bg-primary-foreground/5 border border-primary-foreground/10 hover:bg-primary-foreground/10 hover:border-accent/50 transition-all duration-300">
+            <div class="absolute -top-3 -left-3 w-10 h-10 rounded-full bg-accent text-accent-foreground flex items-center justify-center font-bold text-sm">05</div>
+            <div class="flex items-start gap-4 pt-2">
+              <div class="flex-shrink-0 w-14 h-14 rounded-xl bg-accent/20 flex items-center justify-center group-hover:bg-accent/30 transition-colors">
+                <span class="material-icons-outlined text-accent text-2xl">rocket_launch</span>
+              </div>
+              <div class="flex-1">
+                <h3 class="font-semibold text-xl mb-2 text-primary-foreground">Riset Taktis & Eksekusi Momentum</h3>
+                <p class="text-primary-foreground/70 leading-relaxed">Seni memetakan kelemahan kompetitor serta jeli menunggangi atau menciptakan ombak peristiwa komersial untuk melipatgandakan penjualan secara instan.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Target Audience Section -->
+  <section class="py-20 lg:py-28 bg-background">
+    <div class="container mx-auto px-4">
+      <div class="max-w-[800px] mx-auto flex flex-col gap-12">
+        <div class="text-center flex flex-col gap-4">
+          <span class="inline-block px-4 py-1.5 rounded-full bg-accent/10 text-accent text-sm font-medium self-center">
+            Untuk Siapa?
+          </span>
+          <h2 class="text-3xl md:text-4xl font-bold text-foreground text-balance">
+            E-book Ini Cocok Untuk Anda
+          </h2>
+        </div>
+        
+        <div class="flex flex-col gap-6">
+          <!-- Audience 1 -->
+          <div class="group flex items-start gap-6 p-6 rounded-2xl border border-border bg-card hover:border-accent/50 hover:shadow-lg transition-all duration-300">
+            <div class="flex-shrink-0 w-16 h-16 rounded-2xl bg-teal-500 flex items-center justify-center group-hover:scale-110 transition-transform duration-300 shadow-lg">
+              <span class="material-icons-outlined text-white text-3xl">storefront</span>
+            </div>
+            <div class="flex-1">
+              <h3 class="font-bold text-xl text-foreground mb-1">Pemilik UMKM & Brand Lokal</h3>
+              <p class="text-muted-foreground mt-2 leading-relaxed">Yang lelah bakar duit iklan ritel demi mengejar viralitas semu.</p>
+            </div>
+          </div>
+          
+          <!-- Audience 2 -->
+          <div class="group flex items-start gap-6 p-6 rounded-2xl border border-border bg-card hover:border-accent/50 hover:shadow-lg transition-all duration-300">
+            <div class="flex-shrink-0 w-16 h-16 rounded-2xl bg-amber-500 flex items-center justify-center group-hover:scale-110 transition-transform duration-300 shadow-lg">
+              <span class="material-icons-outlined text-white text-3xl">auto_awesome</span>
+            </div>
+            <div class="flex-1">
+              <h3 class="font-bold text-xl text-foreground mb-1">Young Entrepreneurs</h3>
+              <span class="text-accent font-medium text-sm">Gen Z & Millennials</span>
+              <p class="text-muted-foreground mt-2 leading-relaxed">Yang butuh pondasi bisnis taktis dan lincah beradaptasi tanpa tersesat teori tebal.</p>
+            </div>
+          </div>
+          
+          <!-- Audience 3 -->
+          <div class="group flex items-start gap-6 p-6 rounded-2xl border border-border bg-card hover:border-accent/50 hover:shadow-lg transition-all duration-300">
+            <div class="flex-shrink-0 w-16 h-16 rounded-2xl bg-rose-500 flex items-center justify-center group-hover:scale-110 transition-transform duration-300 shadow-lg">
+              <span class="material-icons-outlined text-white text-3xl">edit</span>
+            </div>
+            <div class="flex-1">
+              <h3 class="font-bold text-xl text-foreground mb-1">Marketer & Copywriter</h3>
+              <p class="text-muted-foreground mt-2 leading-relaxed">Yang ingin menajamkan angle komunikasi agar produk biasa terlihat sangat bernilai.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Price Anchoring Section -->
+  <section class="py-20 lg:py-28 bg-secondary">
+    <div class="container mx-auto px-4">
+      <div class="max-w-[800px] mx-auto flex flex-col gap-12">
+        <div class="text-center flex flex-col gap-4">
+          <span class="inline-block px-4 py-1.5 rounded-full bg-accent/10 text-accent text-sm font-medium self-center">
+            Seharga Ngopi
+          </span>
+          <h2 class="text-3xl md:text-4xl font-bold text-foreground text-balance">
+            Sekali Ngopi vs Ilmu Anti-Boncos
+          </h2>
+        </div>
+        
+        <div class="flex flex-col gap-6">
+          <!-- Coffee Card -->
+          <div class="relative p-6 rounded-2xl bg-card border border-border">
+            <div class="absolute -top-3 left-6 px-3 py-1 rounded-full bg-muted text-muted-foreground text-xs font-medium">
+              Habis dalam 15 Menit
+            </div>
+            
+            <div class="flex items-center gap-4 mb-4 pt-2">
+              <div class="w-14 h-14 rounded-full bg-amber-100 flex items-center justify-center">
+                <span class="material-icons-outlined text-amber-600 text-2xl">local_cafe</span>
+              </div>
+              <div>
+                <h3 class="font-bold text-2xl text-foreground">Rp49.900</h3>
+                <p class="text-muted-foreground">Es Kopi Susu Kekinian</p>
+              </div>
+            </div>
+            
+            <ul class="flex flex-col gap-2 text-muted-foreground">
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-muted-foreground/50"></span>
+                Menguap dalam hitungan menit
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-muted-foreground/50"></span>
+                Tidak meninggalkan jejak
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-muted-foreground/50"></span>
+                Kenikmatan sesaat
+              </li>
+            </ul>
+          </div>
+          
+          <!-- E-book Card -->
+          <div class="relative p-6 rounded-2xl bg-primary text-primary-foreground border-2 border-accent">
+            <div class="absolute -top-3 left-6 px-3 py-1 rounded-full bg-accent text-accent-foreground text-xs font-bold">
+              Investasi Seumur Hidup
+            </div>
+            
+            <div class="flex items-center gap-4 mb-4 pt-2">
+              <div class="w-14 h-14 rounded-full bg-accent/20 flex items-center justify-center">
+                <span class="material-icons-outlined text-accent text-2xl">auto_stories</span>
+              </div>
+              <div>
+                <h3 class="font-bold text-2xl">Rp49.900</h3>
+                <p class="text-primary-foreground/70">E-book Simple Marketing</p>
+              </div>
+            </div>
+            
+            <ul class="flex flex-col gap-2 text-primary-foreground/80 mb-6">
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-accent"></span>
+                Strategi marketing murni
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-accent"></span>
+                Hemat jutaan rupiah dari trial-error
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-accent"></span>
+                Akses selamanya
+              </li>
+            </ul>
+            
+            <a href="#cta" class="flex items-center justify-center gap-2 w-full bg-accent hover:bg-accent/90 text-accent-foreground font-semibold py-3 px-6 rounded-lg transition-colors">
+              Pilih Ilmu, Bukan Kopi
+              <span class="material-icons-outlined text-base">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="py-20 lg:py-28 bg-background">
+    <div class="container mx-auto px-4">
+      <div class="max-w-[800px] mx-auto flex flex-col gap-12">
+        <div class="text-center flex flex-col gap-4">
+          <span class="inline-block px-4 py-1.5 rounded-full bg-accent/10 text-accent text-sm font-medium self-center">
+            FAQ
+          </span>
+          <h2 class="text-3xl md:text-4xl font-bold text-foreground text-balance">
+            Pertanyaan yang Sering Diajukan
+          </h2>
+        </div>
+        
+        <div class="flex flex-col divide-y divide-border">
+          <!-- FAQ 1 -->
+          <details class="group py-6">
+            <summary class="flex items-center justify-between cursor-pointer text-left text-lg font-medium text-foreground hover:text-accent transition-colors list-none">
+              <span>Mengapa e-book ini hanya 15 halaman?</span>
+              <span class="material-icons-outlined text-muted-foreground group-open:rotate-180 transition-transform">expand_more</span>
+            </summary>
+            <p class="mt-4 text-muted-foreground leading-relaxed">
+              Karena e-book ini menganut prinsip Zero Fluff, hanya berisi esensi murni tanpa basa-basi kalimat pengantar. Anda membeli eksekusi, bukan ketebalan halaman.
+            </p>
+          </details>
+          
+          <!-- FAQ 2 -->
+          <details class="group py-6">
+            <summary class="flex items-center justify-between cursor-pointer text-left text-lg font-medium text-foreground hover:text-accent transition-colors list-none">
+              <span>Berapa lama waktu untuk membaca e-book ini?</span>
+              <span class="material-icons-outlined text-muted-foreground group-open:rotate-180 transition-transform">expand_more</span>
+            </summary>
+            <p class="mt-4 text-muted-foreground leading-relaxed">
+              Kurang dari 1 jam. Didesain padat agar bisa Anda habiskan sekali duduk dan langsung diterapkan ke bisnis Anda hari ini juga.
+            </p>
+          </details>
+          
+          <!-- FAQ 3 -->
+          <details class="group py-6">
+            <summary class="flex items-center justify-between cursor-pointer text-left text-lg font-medium text-foreground hover:text-accent transition-colors list-none">
+              <span>Apakah contoh kasusnya relevan dengan pasar Indonesia?</span>
+              <span class="material-icons-outlined text-muted-foreground group-open:rotate-180 transition-transform">expand_more</span>
+            </summary>
+            <p class="mt-4 text-muted-foreground leading-relaxed">
+              Ya. Dr. Kurniawan Muhammad menggunakan pengamatan aktual dan contoh riil lokal, mulai dari strategi brand otomotif, personal branding tokoh lokal, hingga ketulusan pedagang tradisional Indonesia.
+            </p>
+          </details>
+          
+          <!-- FAQ 4 -->
+          <details class="group py-6">
+            <summary class="flex items-center justify-between cursor-pointer text-left text-lg font-medium text-foreground hover:text-accent transition-colors list-none">
+              <span>Siapa penulis e-book ini?</span>
+              <span class="material-icons-outlined text-muted-foreground group-open:rotate-180 transition-transform">expand_more</span>
+            </summary>
+            <p class="mt-4 text-muted-foreground leading-relaxed">
+              E-book ini disarikan dari buku "Ayat-Ayat Marketing" karya Dr. Kurniawan Muhammad, seorang jurnalis senior sekaligus pendiri Kusuma Academy. Beliau adalah seorang eksekutif media senior di Jawa Pos Group yang saat ini juga menjabat sebagai Direktur Jawa Pos Radar Kediri.
+            </p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="py-20 lg:py-28 bg-primary text-primary-foreground">
+    <div class="container mx-auto px-4">
+      <div class="max-w-[800px] mx-auto flex flex-col gap-12">
+        <div class="text-center flex flex-col gap-4">
+          <span class="inline-block px-4 py-1.5 rounded-full bg-accent/20 text-accent text-sm font-medium self-center">
+            Testimoni
+          </span>
+          <h2 class="text-3xl md:text-4xl font-bold text-balance">
+            Apa Kata Mereka?
+          </h2>
+        </div>
+        
+        <div class="flex flex-col gap-6">
+          <!-- Testimonial 1 -->
+          <div class="relative p-6 rounded-2xl bg-primary-foreground/5 border border-primary-foreground/10">
+            <span class="material-icons-outlined absolute top-6 right-6 text-3xl text-accent/30">format_quote</span>
+            
+            <div class="flex gap-1 mb-4">
+              <span class="material-icons-outlined text-accent text-base">star</span>
+              <span class="material-icons-outlined text-accent text-base">star</span>
+              <span class="material-icons-outlined text-accent text-base">star</span>
+              <span class="material-icons-outlined text-accent text-base">star</span>
+              <span class="material-icons-outlined text-accent text-base">star</span>
+            </div>
+            
+            <p class="text-primary-foreground/80 leading-relaxed mb-6">
+              "Setelah baca e-book ini, saya sadar kesalahan selama ini adalah terlalu fokus pada fitur produk. Sekarang saya paham cara menyampaikan nilai produk ke pelanggan."
+            </p>
+            
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 rounded-full bg-accent/20 flex items-center justify-center text-accent font-bold">R</div>
+              <div>
+                <h4 class="font-semibold text-primary-foreground">Rina Kartika</h4>
+                <p class="text-sm text-primary-foreground/60">Pemilik UMKM Kuliner</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Testimonial 2 -->
+          <div class="relative p-6 rounded-2xl bg-primary-foreground/5 border border-primary-foreground/10">
+            <span class="material-icons-outlined absolute top-6 right-6 text-3xl text-accent/30">format_quote</span>
+            
+            <div class="flex gap-1 mb-4">
+              <span class="material-icons-outlined text-accent text-base">star</span>
+              <span class="material-icons-outlined text-accent text-base">star</span>
+              <span class="material-icons-outlined text-accent text-base">star</span>
+              <span class="material-icons-outlined text-accent text-base">star</span>
+              <span class="material-icons-outlined text-accent text-base">star</span>
+            </div>
+            
+            <p class="text-primary-foreground/80 leading-relaxed mb-6">
+              "Baca 15 halaman tapi dampaknya luar biasa. Hemat waktu, langsung ke inti. Cocok buat pebisnis muda yang tidak punya waktu baca buku tebal."
+            </p>
+            
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 rounded-full bg-accent/20 flex items-center justify-center text-accent font-bold">B</div>
+              <div>
+                <h4 class="font-semibold text-primary-foreground">Budi Santoso</h4>
+                <p class="text-sm text-primary-foreground/60">Founder Startup Digital</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Testimonial 3 -->
+          <div class="relative p-6 rounded-2xl bg-primary-foreground/5 border border-primary-foreground/10">
+            <span class="material-icons-outlined absolute top-6 right-6 text-3xl text-accent/30">format_quote</span>
+            
+            <div class="flex gap-1 mb-4">
+              <span class="material-icons-outlined text-accent text-base">star</span>
+              <span class="material-icons-outlined text-accent text-base">star</span>
+              <span class="material-icons-outlined text-accent text-base">star</span>
+              <span class="material-icons-outlined text-accent text-base">star</span>
+              <span class="material-icons-outlined text-accent text-base">star</span>
+            </div>
+            
+            <p class="text-primary-foreground/80 leading-relaxed mb-6">
+              "Formula anti-boncos seharga ngopi ini beneran works. ROI dari ilmu di e-book ini sudah balik berkali-kali lipat dalam sebulan pertama."
+            </p>
+            
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 rounded-full bg-accent/20 flex items-center justify-center text-accent font-bold">D</div>
+              <div>
+                <h4 class="font-semibold text-primary-foreground">Dewi Anggraini</h4>
+                <p class="text-sm text-primary-foreground/60">Digital Marketer</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA Section -->
+  <section id="cta" class="py-20 lg:py-28 bg-background">
+    <div class="container mx-auto px-4">
+      <div class="max-w-[800px] mx-auto flex flex-col items-center text-center gap-8">
+        <h2 class="text-3xl md:text-4xl font-bold text-foreground text-balance">
+          Kuasai Strategi Pasar Sekarang.
+          <span class="text-accent"> Investasi Seharga Sekali Ngopi!</span>
+        </h2>
+        
+        <p class="text-lg text-muted-foreground max-w-xl">
+          Jangan biarkan modal bisnis Anda habis untuk uji coba yang buta. Amankan pintasan strategi marketing murni ini sekarang juga.
+        </p>
+        
+        <a href="#" class="inline-flex items-center gap-2 bg-accent hover:bg-accent/90 text-accent-foreground font-semibold text-lg px-10 py-4 rounded-lg transition-colors">
+          Ambil Akses Instan. Hanya Rp49.900!
+          <span class="material-icons-outlined">arrow_forward</span>
+        </a>
+        
+        <!-- Trust Badges -->
+        <div class="flex flex-wrap justify-center gap-6 text-sm text-muted-foreground">
+          <div class="flex items-center gap-2">
+            <span class="material-icons-outlined text-accent">verified_user</span>
+            <span>Pembayaran Aman</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="material-icons-outlined text-accent">bolt</span>
+            <span>Akses Instan</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="material-icons-outlined text-accent">schedule</span>
+            <span>Baca dalam 1 Jam</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Footer -->
+    <footer class="mt-20 pt-8 border-t border-border">
+      <div class="container mx-auto px-4">
+        <div class="max-w-[800px] mx-auto flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-muted-foreground">
+          <p>Disarikan dari "Ayat-Ayat Marketing" karya Dr. Kurniawan Muhammad</p>
+          <p>&copy; 2026 Kusuma Academy. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </section>
+
+</body>
+</html>
